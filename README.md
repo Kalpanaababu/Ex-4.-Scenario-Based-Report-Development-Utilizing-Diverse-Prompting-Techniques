@@ -15,7 +15,7 @@ To design and develop an AI-powered chatbot for a retail environment that can ha
 
 ## Prompt:
 
-**Common Prompt for ChatGPT and Gemini:**
+
 
 Act as an AI-powered customer support chatbot for an online retail store. Your responsibility is to assist customers with their inquiries and provide a friendly and helpful shopping experience.
 
